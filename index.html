@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <title>Creator Studio · Login</title>
+  <style>
+    :root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#171923;background:#f5f6fa;font-synthesis:none}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh}button,input{font:inherit}.login-page{min-height:100vh;display:grid;place-items:center;padding:32px 18px}.login-wrap{width:min(100%,390px);text-align:center}.brand-note{font-size:42px;font-weight:800;color:#fe2c55;line-height:1}.login-wrap h1{font-size:27px;margin:13px 0 4px}.subtitle{color:#777b8c;font-size:14px;margin:0 0 25px}.login-card{background:white;text-align:left;border:1px solid #e6e7ee;border-radius:12px;padding:25px 28px 22px;box-shadow:0 12px 32px #1719230a}.login-card h2{font-size:20px;margin:0 0 18px}.field{display:block;font-size:11px;font-weight:750;letter-spacing:.06em;margin:15px 0 7px}.field input{display:block;width:100%;margin-top:7px;border:1px solid #e1e3eb;border-radius:7px;background:#f4f5f8;padding:12px 13px;outline:none}.field input:focus{border-color:#fe2c55;box-shadow:0 0 0 3px #fe2c551a}.primary{width:100%;border:0;border-radius:7px;background:#fe2c55;color:white;font-weight:750;padding:12px;cursor:pointer;margin-top:20px}.primary:hover{background:#e51f49}.hint{text-align:center;color:#777b8c;font-size:12px;margin:15px 0 0}.error{color:#c51c3d;font-size:13px;min-height:18px;margin:10px 0 0}.app{display:none;min-height:100vh}.sidebar{position:fixed;inset:0 auto 0 0;width:218px;background:#111116;color:white;padding:24px 13px;display:flex;flex-direction:column}.side-brand{font-size:16px;font-weight:800;padding:5px 8px;margin:0 0 32px}.nav{padding:12px 13px;margin:3px 0;border-radius:7px;color:#a2a2ad;font-size:14px}.nav.active{background:#292932;color:white;font-weight:700}.logout{margin-top:auto;border:0;background:#292932;color:white;border-radius:7px;padding:11px;cursor:pointer}.main{margin-left:218px;min-height:100vh}.topbar{height:72px;background:white;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,48px);border-bottom:1px solid #eeeef2}.topbar h1{font-size:20px;margin:0}.account{font-size:11px;font-weight:800;letter-spacing:.06em;color:#777b8c}.content{max-width:1180px;margin:0 auto;padding:28px clamp(18px,4vw,48px) 40px}.content h2{font-size:22px;margin:0 0 5px}.muted{color:#777b8c;font-size:13px;margin:0}.profile,.stat,.video{background:white;border:1px solid #e9eaf0;border-radius:9px}.profile{display:flex;align-items:center;padding:14px 18px;margin-top:21px}.avatar{width:48px;height:48px;display:grid;place-items:center;border-radius:9px;background:#fe2c55;color:white;font-size:21px;font-weight:800;margin-right:13px}.profile-name{font-size:14px;font-weight:750}.profile-handle{font-size:12px;color:#777b8c;margin-top:3px}.pill{margin-left:auto;color:#fe2c55;background:#fff0f3;padding:7px 10px;border-radius:6px;font-size:10px;font-weight:800;letter-spacing:.05em}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:14px 0 24px}.stat{padding:14px 15px}.stat-label{font-size:12px;color:#777b8c}.stat-value{font-size:23px;font-weight:800;margin:3px 0}.stat-note{font-size:11px;color:#15966a}.section-title{font-size:16px;margin:0 0 10px}.videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.video{padding:9px}.cover{height:120px;border-radius:6px;display:grid;place-items:center;color:white;font-size:31px;font-weight:700}.video-title{font-size:12px;font-weight:750;margin:10px 3px 3px}.views{font-size:11px;color:#777b8c;margin:0 3px 3px}.footnote{font-size:11px;color:#777b8c;margin-top:16px}@media(max-width:700px){.sidebar{position:static;width:auto;height:auto;padding:12px;display:grid;grid-template-columns:1fr auto;align-items:center}.side-brand{margin:0}.sidebar nav{grid-column:1/-1;display:flex;gap:5px;overflow:auto}.nav{white-space:nowrap;margin:0;padding:9px}.logout{grid-column:2;grid-row:1;margin:0;padding:9px 12px}.main{margin:0}.topbar{height:60px}.stats{gap:8px}.stat{padding:11px 9px}.stat-value{font-size:19px}.videos{grid-template-columns:1fr}.cover{height:105px}}
+  </style>
+</head>
+<body>
+  <main class="login-page" id="loginPage">
+    <div class="login-wrap">
+      <div class="brand-note" aria-hidden="true">♪</div><h1>Creator Studio</h1>
+      <p class="subtitle">A little home for your creator account</p>
+      <form class="login-card" id="loginForm">
+        <h2>Log in</h2>
+        <label class="field">USERNAME<input id="username" autocomplete="username" required></label>
+        <label class="field">PASSWORD<input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit">Log in</button>
+        <p class="error" id="error" role="alert"></p>
+        <p class="hint">Preview login: <strong>demo</strong> / <strong>python123</strong></p>
+      </form>
+    </div>
+  </main>
+  <div class="app" id="dashboard">
+    <aside class="sidebar"><div class="side-brand">♪ creator studio</div><nav><div class="nav active">▦ &nbsp; Overview</div><div class="nav">▷ &nbsp; Videos</div><div class="nav">◉ &nbsp; Audience</div><div class="nav">⚙ &nbsp; Settings</div></nav><button class="logout" id="logout">Log out</button></aside>
+    <main class="main"><header class="topbar"><h1>Overview</h1><span class="account">DEMO ACCOUNT</span></header><section class="content">
+      <h2>Good to see you, Demo Creator 👋</h2><p class="muted">Here’s how your creator account is doing.</p>
+      <div class="profile"><div class="avatar">D</div><div><div class="profile-name">Demo Creator</div><div class="profile-handle">@demo.creator · Lifestyle &amp; fun</div></div><span class="pill">PROFILE</span></div>
+      <div class="stats"><article class="stat"><div class="stat-label">Followers</div><div class="stat-value">12.8K</div><div class="stat-note">+8.2% this month</div></article><article class="stat"><div class="stat-label">Likes</div><div class="stat-value">84.2K</div><div class="stat-note">+12% this month</div></article><article class="stat"><div class="stat-label">Video views</div><div class="stat-value">246K</div><div class="stat-note">Last 30 days</div></article></div>
+      <h3 class="section-title">Recent videos</h3><div class="videos"><article class="video"><div class="cover" style="background:#f6c66b">☀</div><div class="video-title">A slow morning routine</div><p class="views">48.2K views</p></article><article class="video"><div class="cover" style="background:#b7a6ee">♫</div><div class="video-title">My current favorite song</div><p class="views">32.7K views</p></article><article class="video"><div class="cover" style="background:#85d4c4">✦</div><div class="video-title">Weekend little moments</div><p class="views">21.4K views</p></article></div>
+      <p class="footnote">Sample dashboard data · Not connected to TikTok</p>
+    </section></main>
+  </div>
+  <script>
+    const loginPage = document.querySelector('#loginPage');
+    const dashboard = document.querySelector('#dashboard');
+    const form = document.querySelector('#loginForm');
+    const error = document.querySelector('#error');
+    function showLogin(){dashboard.style.display='none';loginPage.style.display='grid';document.title='Creator Studio · Login';form.reset();error.textContent='';}
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      if(document.querySelector('#username').value.trim()==='demo' && document.querySelector('#password').value==='python123'){
+        loginPage.style.display='none';dashboard.style.display='block';document.title='Creator Studio · Dashboard';
+      } else {error.textContent='Could not log in. Try demo / python123.';document.querySelector('#password').select();}
+    });
+    document.querySelector('#logout').addEventListener('click',showLogin);
+  </script>
+</body>
+</html>

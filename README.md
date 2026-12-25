@@ -1,13 +1,21 @@
 ﻿# Creator Studio Login / Dashboard
 
-A small desktop login and TikTok-style creator dashboard preview built with Python's Tkinter.
+A small browser based creator dashboard preview. It uses fictional profile statistics and does not connect to TikTok.
 
-## Run
+## Preview locally
+
+With Python installed, run this from the project folder:
 
 ```powershell
-py app.py
+py -m http.server 8000
 ```
 
-Preview login: `demo` / `python123`.
+Then open <http://localhost:8000>. Preview login: `demo` / `python123`.
 
-The dashboard shows fictional profile statistics and sample videos. It does not connect to TikTok. This is a local UI demo, not production authentication.
+The login is only a front end demo, so it is not secure authentication and should not be used for real accounts.
+
+## Share online
+
+Upload `index.html` to a static site host (for example, Netlify Drop or GitHub Pages) to get a public link people can open. No Python server is needed for the hosted page.
+
+`app.py` is the original Tkinter desktop version.
